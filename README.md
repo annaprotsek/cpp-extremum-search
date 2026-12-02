@@ -1,22 +1,23 @@
-# Lab1_GroupProject
+# Extremum Search — Team Project (C++, CMake, Git)
 
-Лабораторна робота №1 — «Середовище розробки, CMake, командна робота через Git, сучасний C++»
+Finds the extremum of a one-variable function on an interval using two numerical methods, developed by two people in one repository with a shared interface.
 
-**Варіант 8.** Пошук екстремуму функції однієї змінної.
+> Study project (university course): CMake, teamwork through Git, modern C++.
 
-## Команда
-- Студент А — Процик Анна Сергіївна — метод золотого перерізу
-- Студент Б — Сидоренко Уляна Андріївна — метод дихотомії
+## Methods
 
-## Вхідні дані
-Функція f(x), інтервал пошуку [a, b], точність ε.
+| Author | Method |
+|---|---|
+| Anna Protsyk | golden-section search (`student_a.cpp`) |
+| Uliana Sydorenko | bisection / dichotomy (`student_b.cpp`) |
 
-## Результат
-Координата точки екстремуму, значення функції в ній, кількість ітерацій.
+**Input:** function f(x), interval [a, b], precision ε.
+**Output:** the extremum point, the function value there, number of iterations.
 
-## Збірка
+## Build and run
+
+```bash
 cmake -S . -B build
 cmake --build build
-
-## Запуск
-.\build\Debug\Lab1App.exe
+./build/Debug/Lab1App.exe
+```
